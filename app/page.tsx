@@ -101,15 +101,6 @@ export default function Home() {
               <p className={styles.heroSubtitle}>
                 Formação missionária, alcance transcultural e o chamado de ir por todo o mundo.
               </p>
-
-              <div className={styles.heroActions}>
-                <Link href="/register/pam" className={styles.primaryCta}>
-                  Curso de Missões
-                </Link>
-                <Link href="/libras" className={styles.secondaryCta}>
-                  Curso de LIBRAS
-                </Link>
-              </div>
             </div>
 
             {/* Right Interactive Halftone World Map */}

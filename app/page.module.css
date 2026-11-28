@@ -161,57 +161,8 @@
   line-height: 1.55;
   color: #94A3B8;
   max-width: 520px;
-  margin-bottom: 2.25rem;
+  margin-bottom: 0;
   font-weight: 400;
-}
-
-.heroActions {
-  display: flex;
-  align-items: center;
-  gap: 1rem;
-  flex-wrap: wrap;
-}
-
-.primaryCta {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  padding: 0.9rem 1.85rem;
-  border-radius: 9999px;
-  background: linear-gradient(135deg, #FF8A1E 0%, #EA580C 100%);
-  color: #070B16;
-  font-weight: 700;
-  font-size: 0.95rem;
-  text-decoration: none;
-  box-shadow: 0 8px 24px -4px rgba(249, 115, 22, 0.45);
-  transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
-}
-
-.primaryCta:hover {
-  transform: translateY(-2px);
-  box-shadow: 0 12px 28px -4px rgba(249, 115, 22, 0.6);
-  filter: brightness(1.05);
-}
-
-.secondaryCta {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  padding: 0.9rem 1.85rem;
-  border-radius: 9999px;
-  background: rgba(15, 23, 42, 0.55);
-  border: 1px solid rgba(148, 163, 184, 0.28);
-  color: #FFFFFF;
-  font-weight: 600;
-  font-size: 0.95rem;
-  text-decoration: none;
-  transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
-}
-
-.secondaryCta:hover {
-  background: rgba(30, 41, 59, 0.8);
-  border-color: rgba(148, 163, 184, 0.5);
-  transform: translateY(-2px);
 }
 
 /* Halftone World Map Container */
@@ -439,10 +390,6 @@
 
   .heroContent {
     align-items: center;
-  }
-
-  .heroActions {
-    justify-content: center;
   }
 
   .cardsGrid {
