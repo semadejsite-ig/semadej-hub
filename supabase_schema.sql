@@ -13,13 +13,13 @@ create table congregations (
   created_at timestamp with time zone default timezone('utc'::text, now()) not null
 );
 
--- Table: Registrations (Public Pre-enrollment for PAM/LIBRAS)
+-- Table: Registrations (Public Pre-enrollment for PAM/LIBRAS/ESPANHOL)
 create table registrations (
   id uuid primary key default uuid_generate_v4(),
   full_name text not null,
   email text,
   phone text not null,
-  course_type text not null check (course_type in ('PAM', 'LIBRAS')),
+  course_type text not null check (course_type in ('PAM', 'LIBRAS', 'ESPANHOL')),
   status text default 'pending' check (status in ('pending', 'approved', 'rejected')),
   created_at timestamp with time zone default timezone('utc'::text, now()) not null
 );

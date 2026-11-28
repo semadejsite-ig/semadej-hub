@@ -3,16 +3,22 @@
 import { useState } from 'react';
 import { supabase } from '@/utils/supabase/client';
 import styles from './RegistrationForm.module.css';
-import { Check, AlertCircle, Send, ArrowRight } from 'lucide-react';
+import { Check, AlertCircle, ArrowRight, ShieldCheck } from 'lucide-react';
 import { maskPhone } from '@/utils/masks';
 
 interface RegistrationFormProps {
-    courseType: 'PAM' | 'LIBRAS';
+    courseType: 'PAM' | 'LIBRAS' | 'ESPANHOL';
     badge?: string;
     title: string;
     subtitle: string;
     courseDisplayName?: string;
 }
+
+const DEFAULT_COURSE_NAMES: Record<RegistrationFormProps['courseType'], string> = {
+    PAM: 'Curso de Missões (Material EMAD)',
+    LIBRAS: 'Curso de LIBRAS',
+    ESPANHOL: 'Curso de Espanhol Missionário',
+};
 
 export function RegistrationForm({
     courseType,
@@ -30,7 +36,7 @@ export function RegistrationForm({
     const [status, setStatus] = useState<'idle' | 'success' | 'error'>('idle');
     const [errorMessage, setErrorMessage] = useState('');
 
-    const displayName = courseDisplayName || (courseType === 'PAM' ? 'EMAD (Curso Básico de Missões)' : 'Curso de LIBRAS');
+    const displayName = courseDisplayName || DEFAULT_COURSE_NAMES[courseType];
 
     const handleSubmit = async (e: React.FormEvent) => {
         e.preventDefault();
@@ -156,16 +162,25 @@ export function RegistrationForm({
                 </div>
             )}
 
-            <button type="submit" disabled={loading} className={styles.submitButton}>
-                {loading ? (
-                    'Enviando pré-matrícula...'
-                ) : (
-                    <>
-                        <span>Confirmar Pré-Matrícula</span>
-                        <ArrowRight size={18} />
-                    </>
-                )}
-            </button>
+            <div className={styles.submitFooter}>
+                <button type="submit" disabled={loading} className={styles.submitButton}>
+                    {loading ? (
+                        'Enviando pré-matrícula...'
+                    ) : (
+                        <>
+                            <span>Confirmar Pré-Matrícula</span>
+                            <ArrowRight size={18} />
+                        </>
+                    )}
+                </button>
+
+                <p className={styles.reassuranceNote}>
+                    <ShieldCheck size={15} className={styles.reassuranceIcon} />
+                    <span>
+                        Pré-inscrição gratuita e sem compromisso. Formato híbrido: cronograma de aulas, valores e encontros presenciais serão combinados com a turma pelo WhatsApp.
+                    </span>
+                </p>
+            </div>
         </form>
     );
 }

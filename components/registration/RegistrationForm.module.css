@@ -87,6 +87,30 @@
   background: rgba(15, 23, 42, 0.95);
 }
 
+.submitFooter {
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+}
+
+.reassuranceNote {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.45rem;
+  font-size: 0.8rem;
+  color: #94A3B8;
+  text-align: center;
+  line-height: 1.45;
+  margin: 0;
+  padding: 0 0.5rem;
+}
+
+.reassuranceIcon {
+  color: #34D399;
+  flex-shrink: 0;
+}
+
 .submitButton {
   margin-top: 0.75rem;
   width: 100%;

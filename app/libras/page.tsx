@@ -2,7 +2,7 @@ import Link from 'next/link';
 import { Header } from '@/components/layout/Header';
 import { Footer } from '@/components/layout/Footer';
 import styles from './page.module.css';
-import { ArrowRight, HandMetal, History, Users, Puzzle, MessageCircle, Sparkles } from 'lucide-react';
+import { ArrowRight, HandMetal, History, Users, Puzzle, MessageCircle, Sparkles, Video, Award } from 'lucide-react';
 
 export default function LIBRASPage() {
     return (
@@ -21,6 +21,19 @@ export default function LIBRASPage() {
                         <p className={styles.subtitle}>
                             O Evangelho é para todos. Aprenda a Língua Brasileira de Sinais e seja um instrumento de inclusão no Reino. Quebre a barreira do silêncio.
                         </p>
+
+                        <div className={styles.highlightPills}>
+                            <span className={styles.pillFeature}>
+                                <Video size={16} color="#38BDF8" /> Formato Híbrido (Online + Encontros Presenciais)
+                            </span>
+                            <span className={styles.pillFeature}>
+                                <HandMetal size={16} color="#06B6D4" /> Prática & Inclusão
+                            </span>
+                            <span className={styles.pillFeature}>
+                                <Award size={16} color="#34D399" /> Certificado SEMADEJ
+                            </span>
+                        </div>
+
                         <div className="flex gap-4 justify-center">
                             <Link href="/register/libras" className={styles.primaryCta}>
                                 <span>Inscrever-se Agora</span>

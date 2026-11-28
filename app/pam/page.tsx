@@ -161,18 +161,18 @@ export default function EMADPage() {
                 {/* HERO */}
                 <section className={styles.hero}>
                     <div className={styles.heroContent}>
-                        <div className={styles.badge}>EMAD • Escola de Missões Online</div>
+                        <div className={styles.badge}>Material Didático EMAD • Escola de Missões</div>
                         <h1 className={styles.title}>
-                            Curso Básico de <br />
+                            Curso de <br />
                             <span className={styles.titleHighlight}>Missões</span>
                         </h1>
                         <p className={styles.subtitle}>
-                            Você que procura ampliar o conhecimento e se preparar para o desenvolvimento de seu ministério, seja ele local ou transcultural, encontrará na <strong>EMAD</strong> as matérias e ferramentas fundamentais para cumprir a Grande Comissão.
+                            Você que procura ampliar o conhecimento e se preparar para o desenvolvimento de seu ministério, seja ele local ou transcultural, encontrará neste curso — baseado no material oficial da <strong>EMAD</strong> — as matérias e ferramentas fundamentais para cumprir a Grande Comissão.
                         </p>
 
                         <div className={styles.highlightPills}>
                             <span className={styles.pillFeature}>
-                                <Video size={16} color="#38BDF8" /> 100% Online
+                                <Video size={16} color="#38BDF8" /> Formato Híbrido (Online + Encontros Presenciais)
                             </span>
                             <span className={styles.pillFeature}>
                                 <Award size={16} color="#34D399" /> Certificado Incluso
@@ -184,7 +184,7 @@ export default function EMADPage() {
 
                         <div className="flex justify-center">
                             <Link href="/register/pam" className={styles.primaryCta}>
-                                <span>Quero me Matricular na EMAD</span>
+                                <span>Quero me Matricular no Curso de Missões</span>
                                 <ArrowRight size={18} />
                             </Link>
                         </div>
@@ -196,7 +196,7 @@ export default function EMADPage() {
                     <div className={styles.sectionHeader}>
                         <h2 className={styles.sectionTitle}>Grade Curricular Completa</h2>
                         <p className={styles.sectionSubtitle}>
-                            Uma formação estruturada em 10 módulos essenciais com vídeo-aulas, avaliações práticas de fixação e materiais bônus de planejamento.
+                            Uma formação estruturada em 10 módulos essenciais em formato híbrido (aulas online e encontros presenciais combinados com a turma), avaliações práticas de fixação e materiais bônus de planejamento.
                         </p>
                     </div>
 
@@ -249,7 +249,7 @@ export default function EMADPage() {
                                     </li>
                                     <li className={styles.lessonItem}>
                                         <span className={styles.lessonBullet}>★</span>
-                                        <strong>Certificado Oficial de Conclusão da EMAD</strong>
+                                        <strong>Certificado Oficial de Conclusão (Grade EMAD)</strong>
                                     </li>
                                 </ul>
                             </div>
@@ -262,10 +262,10 @@ export default function EMADPage() {
                     <div className="max-w-2xl mx-auto px-4">
                         <h2 className={styles.ctaTitle}>Pronto para Desenvolver seu Ministério?</h2>
                         <p className={styles.ctaText}>
-                            Garanta sua vaga na EMAD e faça parte da nova geração de homens e mulheres capacitados para alcançar vidas na igreja local e nos confins da terra.
+                            Garanta sua vaga no Curso de Missões e faça parte da nova geração de homens e mulheres capacitados para alcançar vidas na igreja local e nos confins da terra.
                         </p>
                         <Link href="/register/pam" className={styles.primaryCta}>
-                            <span>FAZER MINHA INSCRIÇÃO NA EMAD</span>
+                            <span>FAZER MINHA INSCRIÇÃO NO CURSO DE MISSÕES</span>
                             <ArrowRight size={18} />
                         </Link>
                     </div>

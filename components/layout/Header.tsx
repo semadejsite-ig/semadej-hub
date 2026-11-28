@@ -30,13 +30,19 @@ export function Header() {
                             href="/pam"
                             className={`${styles.pillLink} ${isLinkActive('/pam') ? styles.pillLinkActive : ''}`}
                         >
-                            Cursos (EMAD)
+                            Missões
                         </Link>
                         <Link
                             href="/libras"
                             className={`${styles.pillLink} ${isLinkActive('/libras') ? styles.pillLinkActive : ''}`}
                         >
                             LIBRAS
+                        </Link>
+                        <Link
+                            href="/espanhol"
+                            className={`${styles.pillLink} ${isLinkActive('/espanhol') ? styles.pillLinkActive : ''}`}
+                        >
+                            Espanhol
                         </Link>
                         <Link
                             href="/pedidos"

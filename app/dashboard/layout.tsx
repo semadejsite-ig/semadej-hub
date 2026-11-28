@@ -259,6 +259,14 @@ export default function DashboardLayout({
                                 <User size={18} />
                                 Candidatos LIBRAS
                             </Link>
+                            <Link 
+                                href="/dashboard/registrations/espanhol" 
+                                className={`${styles.navItem} ${isActive('/dashboard/registrations/espanhol') ? styles.active : ''}`} 
+                                onClick={() => setSidebarOpen(false)}
+                            >
+                                <User size={18} />
+                                Candidatos ESPANHOL
+                            </Link>
                         </>
                     )}
 

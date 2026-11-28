@@ -104,7 +104,7 @@ export default function Home() {
 
               <div className={styles.heroActions}>
                 <Link href="/register/pam" className={styles.primaryCta}>
-                  Matrícula EMAD
+                  Curso de Missões
                 </Link>
                 <Link href="/libras" className={styles.secondaryCta}>
                   Curso de LIBRAS
@@ -250,7 +250,7 @@ export default function Home() {
         {/* 5 Architectural Dark-Glass Cards Section */}
         <section className={styles.cardsSection} id="cursos">
           <div className={styles.cardsGrid}>
-            {/* 1. EMAD */}
+            {/* 1. Curso de Missões */}
             <article className={styles.featureCard}>
               <div className={styles.cardTop}>
                 <div className={`${styles.iconWrapper} ${styles.iconGreen}`}>
@@ -261,9 +261,9 @@ export default function Home() {
                 </span>
               </div>
               <div className={styles.cardBody}>
-                <h2 className={styles.cardTitle}>EMAD</h2>
+                <h2 className={styles.cardTitle}>Curso de Missões</h2>
                 <p className={styles.cardDescription}>
-                  Escola de Missões. Formação teológica e prática para o campo missionário.
+                  Formação teológica e prática para o campo missionário (Material didático EMAD).
                 </p>
               </div>
               <Link href="/pam" className={styles.cardAction}>
@@ -294,14 +294,14 @@ export default function Home() {
               </Link>
             </article>
 
-            {/* 3. Curso de Espanhol (Em breve) */}
+            {/* 3. Curso de Espanhol */}
             <article className={styles.featureCard}>
               <div className={styles.cardTop}>
                 <div className={`${styles.iconWrapper} ${styles.iconAmber}`}>
                   <Globe size={20} />
                 </div>
                 <span className={`${styles.statusBadge} ${styles.badgeAmber}`}>
-                  Em breve
+                  Inscrições Abertas
                 </span>
               </div>
               <div className={styles.cardBody}>
@@ -310,10 +310,10 @@ export default function Home() {
                   Capacitação linguística para missões transculturais na América Latina.
                 </p>
               </div>
-              <span className={`${styles.cardAction} ${styles.cardActionMuted}`}>
-                <span>Lista de espera</span>
+              <Link href="/espanhol" className={styles.cardAction}>
+                <span>Inscrever-se</span>
                 <ArrowRight size={15} />
-              </span>
+              </Link>
             </article>
 
             {/* 4. Pedidos de Oração */}
